@@ -16,4 +16,9 @@ export default defineConfig({
       "@": path.resolve(__dirname, "src"),
     },
   },
+  server: {
+    host: "0.0.0.0",
+    // Allow the Arena preview host so the live preview can load the dev server.
+    allowedHosts: [".e2b.app"],
+  },
 });
